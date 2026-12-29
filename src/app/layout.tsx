@@ -2,14 +2,14 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Hola Rober",
+  title: "RoberOS",
   description:
     "Tu dashboard personal de noticias, clima y trending topics diarios.",
-  applicationName: "Hola Rober",
+  applicationName: "RoberOS",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Hola Rober",
+    title: "RoberOS",
   },
   icons: {
     icon: [

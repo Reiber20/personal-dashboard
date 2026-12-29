@@ -1,4 +1,4 @@
-const CACHE_NAME = "hola-rober-v2";
+const CACHE_NAME = "roberos-v3";
 const APP_SHELL = ["/", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

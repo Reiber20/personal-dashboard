@@ -86,7 +86,7 @@ export function InstallAppButton() {
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <h3 className="text-base font-bold">Instalar Hola Rober</h3>
+                <h3 className="text-base font-bold">Instalar RoberOS</h3>
                 <p className="mt-1 text-xs text-slate-500 dark:text-slate-300">
                   Añádela a tu pantalla de inicio para usarla como app nativa.
                 </p>

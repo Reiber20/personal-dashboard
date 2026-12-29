@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Hola Rober — Noticias y Clima",
-    short_name: "Hola Rober",
+    name: "RoberOS — Noticias y Clima",
+    short_name: "RoberOS",
     description:
       "Tu dashboard personal de noticias relevantes, trending topics e intereses del día.",
     start_url: "/",

@@ -1264,11 +1264,15 @@ export function DashboardClient() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
           <div className="min-w-0">
             <div className="flex items-center gap-2">
-              <span className="inline-flex h-7 w-7 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-sky-500 text-xs font-black text-white shadow-sm">
-                RM
-              </span>
+              <img
+                src="/icons/icon-192.png"
+                alt="RoberOS"
+                width={32}
+                height={32}
+                className="h-8 w-8 shrink-0 rounded-lg object-contain shadow-sm"
+              />
               <h1 className="truncate text-lg font-extrabold tracking-tight">
-                Hola Rober
+                RoberOS
               </h1>
             </div>
             <p className="mt-0.5 truncate text-xs text-slate-500 dark:text-slate-400">
