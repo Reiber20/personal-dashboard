@@ -16,7 +16,7 @@ export const metadata: Metadata = {
       { url: "/icons/roberos-v2-192.png", sizes: "192x192", type: "image/png" },
       { url: "/icons/roberos-v2-512.png", sizes: "512x512", type: "image/png" },
     ],
-    shortcut: "/favicon.ico",
+    shortcut: "/favicon.ico?v=2",
     apple: [
       {
         url: "/icons/roberos-v2-apple-180.png",

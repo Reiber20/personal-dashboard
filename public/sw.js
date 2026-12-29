@@ -1,7 +1,6 @@
-const CACHE_NAME = "roberos-v5";
+const CACHE_NAME = "roberos-v6";
 const APP_SHELL = [
   "/",
-  "/favicon.ico",
   "/icons/roberos-v2-192.png",
   "/icons/roberos-v2-512.png",
   "/icons/roberos-v2-maskable-512.png",
@@ -37,9 +36,15 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for API and navigation requests so news stays fresh,
-  // falling back to cache when offline.
-  if (url.pathname.startsWith("/api/") || request.mode === "navigate") {
+  // Network-first for API, navigation, manifest, favicon and service worker
+  // so updates, app name and icons stay fresh.
+  if (
+    url.pathname.startsWith("/api/") ||
+    request.mode === "navigate" ||
+    url.pathname === "/manifest.webmanifest" ||
+    url.pathname === "/favicon.ico" ||
+    url.pathname === "/sw.js"
+  ) {
     event.respondWith(
       fetch(request)
         .then((response) => {
