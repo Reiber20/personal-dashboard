@@ -1,5 +1,12 @@
-const CACHE_NAME = "roberos-v3";
-const APP_SHELL = ["/", "/icons/icon-192.png", "/icons/icon-512.png"];
+const CACHE_NAME = "roberos-v4";
+const APP_SHELL = [
+  "/",
+  "/favicon.ico",
+  "/icons/roberos-192.png",
+  "/icons/roberos-512.png",
+  "/icons/roberos-maskable-512.png",
+  "/icons/roberos-apple-180.png",
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

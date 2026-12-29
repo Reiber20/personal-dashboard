@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "RoberOS — Noticias y Clima",
+    name: "RoberOS",
     short_name: "RoberOS",
     description:
       "Tu dashboard personal de noticias relevantes, trending topics e intereses del día.",
@@ -14,13 +14,19 @@ export default function manifest(): MetadataRoute.Manifest {
     lang: "es",
     icons: [
       {
-        src: "/icons/icon-192.png",
+        src: "/icons/roberos-192.png",
         sizes: "192x192",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/icons/icon-512.png",
+        src: "/icons/roberos-512.png",
+        sizes: "512x512",
+        type: "image/png",
+        purpose: "any",
+      },
+      {
+        src: "/icons/roberos-maskable-512.png",
         sizes: "512x512",
         type: "image/png",
         purpose: "maskable",
