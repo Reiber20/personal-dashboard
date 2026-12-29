@@ -1265,7 +1265,7 @@ export function DashboardClient() {
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <img
-                src="/icons/roberos-192.png"
+                src="/icons/roberos-v2-192.png"
                 alt="RoberOS"
                 width={32}
                 height={32}
